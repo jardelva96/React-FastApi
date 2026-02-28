@@ -1,0 +1,27 @@
+# Root ignore
+.DS_Store
+*.log
+*.sqlite3
+*.db
+.env
+.env.*
+
+# Python / backend
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db

@@ -1,0 +1,26 @@
+# ============================================================
+# DOCKER COMPOSE
+# ============================================================
+# Sobe o PostgreSQL para desenvolvimento local.
+# Execute: docker-compose up -d
+# ============================================================
+
+version: '3.8'
+
+services:
+  # Banco de dados PostgreSQL
+  postgres:
+    image: postgres:15
+    container_name: postgres_local
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: produtos_db
+    ports:
+      - "5432:5432"    # porta local:porta container
+    volumes:
+      # Persiste os dados mesmo após reiniciar o container
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

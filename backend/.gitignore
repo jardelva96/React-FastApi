@@ -1,0 +1,28 @@
+# ============================================================
+# ARQUIVOS QUE O GIT DEVE IGNORAR
+# ============================================================
+
+# Variáveis de ambiente — NUNCA commite isso
+# Contém senhas e chaves secretas
+.env
+
+# Ambiente virtual do Python — cada dev tem o seu
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

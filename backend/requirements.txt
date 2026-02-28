@@ -1,0 +1,46 @@
+# ============================================================
+# DEPENDÊNCIAS DO PROJETO
+# ============================================================
+# Para instalar tudo: pip install -r requirements.txt
+# ============================================================
+
+# FastAPI — o framework principal da API
+fastapi==0.111.0
+
+# Uvicorn — o servidor que roda o FastAPI (equivalente ao Tomcat no Java)
+uvicorn[standard]==0.29.0
+
+# SQLAlchemy — ORM para o banco de dados (equivalente ao JPA/Hibernate no Java)
+sqlalchemy==2.0.30
+
+# Psycopg2 — driver de conexão com PostgreSQL (o SQLAlchemy usa por baixo)
+psycopg2-binary==2.9.9
+
+# Alembic — controle de migrations do banco (equivalente ao Flyway no Java)
+alembic==1.13.1
+
+# Pydantic — validação de dados e DTOs (já vem com FastAPI mas declaramos a versão)
+pydantic[email]==2.7.1
+
+# Pydantic-settings — carrega variáveis de ambiente (usa o .env)
+pydantic-settings==2.2.1
+
+# Python-jose — gera e valida tokens JWT para autenticação
+python-jose[cryptography]==3.3.0
+
+# Passlib — criptografia de senhas com bcrypt
+passlib[bcrypt]==1.7.4
+# Bcrypt backend pin para evitar incompatibilidades no Windows
+bcrypt==4.1.2
+
+# Python-dotenv — carrega o arquivo .env com as variáveis de ambiente
+python-dotenv==1.0.1
+
+# Httpx — cliente HTTP para testes e chamadas externas
+httpx==0.27.0
+
+# Pytest — framework de testes
+pytest==8.2.0
+
+# Pytest-asyncio — suporte a testes assíncronos
+pytest-asyncio==0.23.6

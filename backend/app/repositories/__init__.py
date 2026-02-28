@@ -1,0 +1,3 @@
+from app.repositories.produto_repository import produto_repository
+from app.repositories.categoria_repository import categoria_repository
+from app.repositories.usuario_repository import usuario_repository
